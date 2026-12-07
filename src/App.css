@@ -143,21 +143,12 @@ h1 span {
   aspect-ratio: 4 / 5;
   justify-self: end;
   overflow: hidden;
-  border: 1px solid #d9c8ee;
+  border: 1px solid #d6d8dc;
   border-radius: 32px;
   background:
-    radial-gradient(circle at 75% 20%, #ffffff 0%, transparent 45%),
-    linear-gradient(145deg, #ede3fa, #d6c2ef);
-  box-shadow: 0 24px 64px rgb(76 29 149 / 10%);
-}
-
-.retrato-detalhe {
-  position: absolute;
-  top: 22px;
-  right: 26px;
-  color: var(--roxo);
-  font-size: 1.3rem;
-  font-weight: 600;
+    radial-gradient(circle at 78% 14%, #ffffff 0%, transparent 48%),
+    linear-gradient(155deg, #fafafa 0%, #e6e7ea 50%, #9ea3ab 100%);
+  box-shadow: 0 24px 64px rgb(30 32 36 / 12%);
 }
 
 .retrato-legenda {
@@ -343,7 +334,7 @@ h2 {
   object-fit: cover;
   border: 6px solid #ffffff;
   border-radius: 50%;
-  box-shadow: 0 16px 40px rgb(76 29 149 / 18%);
+  box-shadow: 0 16px 40px rgb(30 32 36 / 22%);
 }
 
 /* Links de contato */

@@ -31,8 +31,8 @@ export const portfolio = {
       id: 'semana-santa-sjdr',
       titulo: 'Semana Santa SJDR',
       descricao:
-        'Projeto pessoal em andamento dedicado à Semana Santa de São João del-Rei.',
-      tecnologias: 'Em definição',
+        'Nova versão do projeto do meu TCC em Ciência da Computação, agora com tecnologias atuais e inteligência artificial. Começou com foco em estudos e tem a intenção de ser publicado para uso público.',
+      tecnologias: 'Inteligência artificial • Stack em evolução',
       status: 'Em andamento',
     },
     {
