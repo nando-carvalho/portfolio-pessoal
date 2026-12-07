@@ -53,10 +53,6 @@ function App() {
           </div>
 
           <div className="retrato">
-            <span className="retrato-detalhe" aria-hidden="true">
-              &lt;/&gt;
-            </span>
-
             <img
               className="foto-perfil"
               src={nome.foto}
