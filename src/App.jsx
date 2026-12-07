@@ -52,18 +52,18 @@ function App() {
             </div>
           </div>
 
-          <div
-            className="retrato"
-            role="img"
-            aria-label={`Monograma de ${nome.exibicao}`}
-          >
+          <div className="retrato">
             <span className="retrato-detalhe" aria-hidden="true">
               &lt;/&gt;
             </span>
 
-            <span className="monograma" aria-hidden="true">
-              {nome.monograma}
-            </span>
+            <img
+              className="foto-perfil"
+              src={nome.foto}
+              alt={`Foto de ${nome.exibicao}`}
+              width="640"
+              height="640"
+            />
 
             <div className="retrato-legenda" aria-hidden="true">
               <strong>{nome.exibicao}</strong>
@@ -107,15 +107,23 @@ function App() {
         <section id="contato" className="secao">
           <h2>Vamos conversar?</h2>
           {socialLinks.length > 0 ? (
-            <ul>
-              {socialLinks.map((link) => (
-                <li key={link.url}>
-                  <a href={link.url} target="_blank" rel="noopener noreferrer">
-                    {link.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
+            <>
+              <p>{portfolio.contato.convite}</p>
+              <ul className="contato-links">
+                {socialLinks.map((link) => (
+                  <li key={link.url}>
+                    <a
+                      className="botao"
+                      href={link.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {link.label} <span aria-hidden="true">↗</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </>
           ) : (
             <p>{portfolio.contato.mensagem}</p>
           )}
