@@ -151,13 +151,6 @@ h1 span {
   box-shadow: 0 24px 64px rgb(76 29 149 / 10%);
 }
 
-.monograma {
-  color: #6d28d9;
-  font-size: clamp(5rem, 10vw, 8rem);
-  font-weight: 650;
-  letter-spacing: -0.08em;
-}
-
 .retrato-detalhe {
   position: absolute;
   top: 22px;
@@ -339,4 +332,26 @@ h2 {
   .botao-secundario {
     transition: none;
   }
+}
+
+/* Foto de perfil em círculo */
+.foto-perfil {
+  width: 68%;
+  height: auto;
+  aspect-ratio: 1;
+  margin-bottom: 72px;
+  object-fit: cover;
+  border: 6px solid #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 16px 40px rgb(76 29 149 / 18%);
+}
+
+/* Links de contato */
+.contato-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
 }

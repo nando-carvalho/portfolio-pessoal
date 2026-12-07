@@ -2,7 +2,7 @@ export const portfolio = {
   nome: {
     completo: 'Luiz Fernando de Carvalho',
     exibicao: 'Fernando Carvalho',
-    monograma: 'FC',
+    foto: '/foto-perfil.webp',
   },
   apresentacao: {
     destaque: 'OLÁ, EU SOU FERNANDO',
@@ -28,19 +28,32 @@ export const portfolio = {
   ],
   projetos: [
     {
+      id: 'semana-santa-sjdr',
+      titulo: 'Semana Santa SJDR',
+      descricao:
+        'Projeto pessoal em andamento dedicado à Semana Santa de São João del-Rei.',
+      tecnologias: 'Em definição',
+      status: 'Em andamento',
+    },
+    {
       id: 'portfolio-pessoal',
       titulo: 'Meu portfólio pessoal',
       descricao:
-        'Construção de um site com React e JavaScript, com publicação planejada no Firebase Hosting.',
-      tecnologias: 'React • Vite • Firebase Hosting',
-      status: 'Em desenvolvimento',
+        'Site pessoal com React e Vite, publicado no Firebase Hosting com deploy automatizado via GitHub Actions.',
+      tecnologias: 'React • Vite • Firebase Hosting • GitHub Actions',
+      status: 'Publicado',
     },
   ],
   contato: {
-    mensagem:
-      'Em breve, meus links para LinkedIn, Instagram, YouTube e GitHub estarão disponíveis aqui.',
+    convite: 'Acompanhe meu trabalho e vamos nos conectar no LinkedIn.',
+    mensagem: 'Em breve, meus contatos estarão disponíveis aqui.',
   },
 }
 
 // Cada item deve ter label e url; use URLs únicas como chaves estáveis.
-export const socialLinks = []
+export const socialLinks = [
+  {
+    label: 'LinkedIn',
+    url: 'https://www.linkedin.com/in/luiz-fernando-de-carvalho-6573ab32',
+  },
+]
