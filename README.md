@@ -1,16 +1,26 @@
-# React + Vite
+# Portfólio pessoal — Fernando Carvalho
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Site pessoal com apresentação, competências, projetos e contato.
 
-Currently, two official plugins are available:
+**Produção:** https://fercarvalho-gcp.web.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Stack
+- React + Vite
+- Firebase Hosting (plano Spark)
+- GitHub Actions com Workload Identity Federation (sem chave JSON)
 
-## React Compiler
+## Rodar localmente
+```bash
+npm ci
+npm run dev      # servidor de desenvolvimento
+npm run lint     # verificação com oxlint
+npm run build    # gera a pasta dist/
+npm run preview  # serve o build localmente
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Conteúdo
+Textos, competências, projetos e redes sociais ficam em `src/data/portfolio.js`.
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Fluxo de publicação
+1. Abrir um PR para `main` → o workflow **Validar Pull Request** roda lint e build.
+2. Fazer o merge → o workflow **Deploy Firebase Hosting** publica em produção.
