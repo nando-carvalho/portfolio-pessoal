@@ -1,31 +1,26 @@
-<!doctype html>
-<html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+# Portfólio pessoal — Fernando Carvalho
 
-    <title>Fernando Carvalho | Engenharia de software, Cloud & APIs</title>
-    <meta
-      name="description"
-      content="Portfólio de Luiz Fernando de Carvalho: Google Cloud, Apigee, integrações de APIs e governança de IA."
-    />
-    <meta name="theme-color" content="#6d28d9" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="canonical" href="https://fercarvalho-gcp.web.app/" />
+Site pessoal com apresentação, competências, projetos e contato.
 
-    <!-- Prévia ao compartilhar em redes sociais (Open Graph) -->
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="pt_BR" />
-    <meta property="og:url" content="https://fercarvalho-gcp.web.app/" />
-    <meta property="og:title" content="Fernando Carvalho | Engenharia de software, Cloud & APIs" />
-    <meta
-      property="og:description"
-      content="Google Cloud, Apigee, integrações de APIs e governança de IA."
-    />
-    <meta name="twitter:card" content="summary" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
-</html>
+**Produção:** https://fercarvalho-gcp.web.app
+
+## Stack
+- React + Vite
+- Firebase Hosting (plano Spark)
+- GitHub Actions com Workload Identity Federation (sem chave JSON)
+
+## Rodar localmente
+```bash
+npm ci
+npm run dev      # servidor de desenvolvimento
+npm run lint     # verificação com oxlint
+npm run build    # gera a pasta dist/
+npm run preview  # serve o build localmente
+```
+
+## Conteúdo
+Textos, competências, projetos e redes sociais ficam em `src/data/portfolio.js`.
+
+## Fluxo de publicação
+1. Abrir um PR para `main` → o workflow **Validar Pull Request** roda lint e build.
+2. Fazer o merge → o workflow **Deploy Firebase Hosting** publica em produção.
